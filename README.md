@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sagar-x-kamboj"><img src="https://img.shields.io/badge/LinkedIn-Sagar-blue?style=for-the-badge&logo=linkedin"/></a>
+  <a href="https://linkedin.com/in/sagarxkamboj"><img src="https://img.shields.io/badge/LinkedIn-Sagar-blue?style=for-the-badge&logo=linkedin"/></a>
   <a href="mailto:Sagarkamboj9765@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-red?style=for-the-badge&logo=gmail"/></a>
   <a href="https://twitter.com/sagarxkamboj"><img src="https://img.shields.io/badge/Twitter-@sagarxkamboj-blue?style=for-the-badge&logo=twitter"/></a>
 </p>
